@@ -6,9 +6,9 @@ Código de la serie «Cómo evaluar un backtest en diez preguntas»: una carpeta
 
 | Artículo | Pregunta | Carpeta | Qué hay |
 |---|---|---|---|
-| 1. La ilusión del backtest perfecto | ¿Simular el pasado equivale a un experimento? | [`01-ilusion-del-backtest-perfecto`](01-ilusion-del-backtest-perfecto) | `bitcoin-media-45.ipynb`: la regla de la media de 45 días sobre Bitcoin |
-| 2. Data snooping: el sesgo que infla tu backtest | ¿Cuántas veces puedo mirar la reserva? | [`02-data-snooping`](02-data-snooping) | `mirar-la-reserva.ipynb`: la simulación. `plantilla-tu-liston.ipynb`: para calcular tu listón |
-| 3. El error de estimación del ratio de Sharpe: cuánto puede explicar el azar | Si pruebo una sola regla y no tiene ventaja, ¿qué Sharpe puede darme la suerte según los años de datos? | [`03-error-del-sharpe`](03-error-del-sharpe) | `suerte-y-anios.ipynb`: la simulación y una celda para tu Sharpe y tus años. `figura.py`: la figura |
+| 1. [La ilusión del backtest perfecto](https://jorgecbarriosmuriel.substack.com/p/la-ilusion-del-backtest-perfecto) | ¿Simular el pasado equivale a un experimento? | [`01-ilusion-del-backtest-perfecto`](01-ilusion-del-backtest-perfecto) | `bitcoin-media-45.ipynb`: la regla de la media de 45 días sobre Bitcoin |
+| 2. [Data snooping: el sesgo que infla tu backtest](https://jorgecbarriosmuriel.substack.com/p/data-snooping-el-sesgo-que-infla) | ¿Cuántas veces puedo mirar la reserva? | [`02-data-snooping`](02-data-snooping) | `mirar-la-reserva.ipynb`: la simulación. `plantilla-tu-liston.ipynb`: para calcular tu listón |
+| 3. [El error de estimación del ratio de Sharpe: cuánto puede explicar el azar](https://jorgecbarriosmuriel.substack.com/p/el-error-de-estimacion-del-ratio) | Si pruebo una sola regla y no tiene ventaja, ¿qué Sharpe puede darme la suerte según los años de datos? | [`03-error-del-sharpe`](03-error-del-sharpe) | `suerte-y-anios.ipynb`: la simulación y una celda para tu Sharpe y tus años. `figura.py`: la figura |
 | 4. Falsos positivos en el backtesting: los límites del p-valor | Si mi regla pasa el listón, ¿es buena? | [`04-falsos-positivos`](04-falsos-positivos) | `pasar-el-liston.ipynb`: las cuentas y las simulaciones. `figura.py`: la figura |
 
 ## Cómo se usa
